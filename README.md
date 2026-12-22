@@ -15,6 +15,8 @@
 
 这个仓库的目的，是让 soys 的“公司”有一份可追溯、可备份、可恢复的设定档案。
 
+![Moe Counter](https://count.getloli.com/@SOYS-personal-orcabot?name=SOYS-personal-orcabot&theme=cat-girls-yay&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
+
 # 2. 项目功能与效果
 
 ## 2.1 Bot 配置存档
