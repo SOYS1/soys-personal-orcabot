@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F1E4"/>
+      <stop offset="100%" stop-color="#D9C69A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE7A8"/>
+      <stop offset="100%" stop-color="#C9963B"/>
+    </linearGradient>
+    <clipPath id="beanClip">
+      <path d="M256 74C337 74 397 143 397 238C397 340 332 425 256 438C180 425 115 340 115 238C115 143 175 74 256 74Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="#0B1726"/>
+
+  <path d="M256 74C337 74 397 143 397 238C397 340 332 425 256 438C180 425 115 340 115 238C115 143 175 74 256 74Z"
+        fill="url(#bean)" stroke="url(#gold)" stroke-width="12"/>
+
+  <g clip-path="url(#beanClip)">
+    <circle cx="256" cy="226" r="92" fill="#C7463B"/>
+    <rect x="115" y="250" width="282" height="12" fill="#0B1726"/>
+    <path d="M115 286C173 266 225 303 281 282C330 264 363 280 397 270L397 438L115 438Z" fill="#122C48"/>
+    <path d="M115 312C177 292 223 326 284 306C331 290 366 304 397 296" fill="none" stroke="url(#gold)" stroke-width="5" opacity="0.9"/>
+    <path d="M115 350C178 330 228 363 286 344C333 328 366 342 397 334" fill="none" stroke="#6FA8D4" stroke-width="3" opacity="0.55"/>
+  </g>
+
+  <path d="M256 74C246 124 246 174 256 222C266 276 274 340 256 438"
+        fill="none" stroke="#0B1726" stroke-width="8" opacity="0.65"/>
+
+  <circle cx="256" cy="226" r="104" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.75"/>
+</svg>

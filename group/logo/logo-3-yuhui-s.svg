@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sunGold" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FFE7A8"/>
+      <stop offset="100%" stop-color="#C9963B"/>
+    </linearGradient>
+    <linearGradient id="sunsetFlow" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="390">
+      <stop offset="0%" stop-color="#FFE7A8"/>
+      <stop offset="42%" stop-color="#C9963B"/>
+      <stop offset="68%" stop-color="#6FA8D4"/>
+      <stop offset="100%" stop-color="#6FA8D4"/>
+    </linearGradient>
+    <linearGradient id="halo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE7A8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C9963B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0B1726"/>
+
+  <!-- 起笔：将满又缺的金色夕阳弧（右上留口），与 s 连成一笔 -->
+  <path d="M300 98 C244 76 184 116 186 180 C188 236 240 260 304 254"
+        fill="none" stroke="url(#halo)" stroke-width="46" stroke-linecap="round"/>
+  <path d="M300 98 C244 76 184 116 186 180 C188 236 240 260 304 254"
+        fill="none" stroke="url(#sunGold)" stroke-width="28" stroke-linecap="round"/>
+
+  <!-- 一笔连续：夕阳弧顺势斜扫，收为冷蓝水波，由粗到细 -->
+  <path d="M300 98 C244 76 184 116 186 180 C188 236 240 260 304 254 C356 249 370 278 330 302 C286 328 214 322 180 356 C152 384 180 420 228 420 C272 420 296 388 330 376 C358 366 376 388 404 376"
+        fill="none" stroke="url(#sunsetFlow)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

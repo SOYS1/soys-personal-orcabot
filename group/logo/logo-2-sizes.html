@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泉眼环 · 尺寸对照</title>
+<style>
+  :root { --bg:#0B1726; --panel:#12243A; --bone:#F6F1E4; --gold:#E2B95E; --line:#2E4E70; --text:#C9D6E4; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--text);
+         font:14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; padding:28px 20px 48px; }
+  main { max-width:920px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:18px; color:var(--bone); letter-spacing:.12em; font-weight:600; }
+  p.sub { margin:0 0 26px; color:#8AA4BE; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px;
+          padding:22px 18px; display:flex; flex-direction:column; align-items:center; gap:18px; }
+  .size { font-size:12px; letter-spacing:.14em; color:var(--gold); }
+  .dark, .light, .mono { display:flex; align-items:center; justify-content:center;
+                         border-radius:8px; padding:14px; width:100%; }
+  .dark { background:#0B1726; border:1px solid var(--line); }
+  .light { background:#F6F1E4; border:1px solid #D9C69A; }
+  .mono { background:#0B1726; border:1px solid var(--line); }
+  .row { display:flex; align-items:flex-end; justify-content:center; gap:16px; flex-wrap:wrap; }
+  .tag { font-size:11px; color:#8AA4BE; text-align:center; }
+  svg { display:block; }
+  .light .bone { stroke:#0B1726; }
+  .light .well { stroke:#C7B99B; }
+  .light .water { stroke:#2E6B9E; }
+  .mono .bone, .mono .gold, .mono .water { stroke:#F6F1E4; }
+  .mono .well { stroke:#5A7390; }
+</style>
+</head>
+<body>
+<main>
+  <h1>泉眼环 · 尺寸对照</h1>
+  <p class="sub">16 / 32 / 64 px — 深蓝底、骨白环、金色井口弧、蓝色泉水弧</p>
+  <div class="grid">
+    <section class="card">
+      <div class="size">16 PX</div>
+      <div class="dark"><div class="row"><svg width="16" height="16" viewBox="0 0 64 64" role="img" aria-label="泉眼环 16px">
+        <rect width="64" height="64" rx="12" fill="#0B1726"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="5.2"/>
+          <path class="gold" d="M17 43A15 9 0 0 0 47 43" stroke="#E2B95E" stroke-width="4.2"/>
+        </g>
+      </svg></div></div>
+      <div class="light"><div class="row"><svg width="16" height="16" viewBox="0 0 64 64" role="img" aria-label="泉眼环 16px 浅底">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="5.2"/>
+          <path class="gold" d="M17 43A15 9 0 0 0 47 43" stroke="#C9963B" stroke-width="4.2"/>
+        </g>
+      </svg></div></div>
+      <div class="mono"><div class="row"><svg width="16" height="16" viewBox="0 0 64 64" role="img" aria-label="泉眼环 16px 单色">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="5.2"/>
+          <path class="gold" d="M17 43A15 9 0 0 0 47 43" stroke="#F6F1E4" stroke-width="4.2"/>
+        </g>
+      </svg></div></div>
+      <div class="tag">简化版：主环 + 金弧</div>
+    </section>
+
+    <section class="card">
+      <div class="size">32 PX</div>
+      <div class="dark"><div class="row"><svg width="32" height="32" viewBox="0 0 64 64" role="img" aria-label="泉眼环 32px">
+        <rect width="64" height="64" rx="12" fill="#0B1726"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="4.6"/>
+          <path class="well" d="M11 42H53" stroke="#2E4E70" stroke-width="2.4"/>
+          <path class="gold" d="M15.5 42A16.5 10.5 0 0 0 48.5 42" stroke="#E2B95E" stroke-width="3.8"/>
+          <path class="water" d="M22 55Q32 60 42 55" stroke="#6FA8D4" stroke-width="3"/>
+        </g>
+      </svg></div></div>
+      <div class="light"><div class="row"><svg width="32" height="32" viewBox="0 0 64 64" role="img" aria-label="泉眼环 32px 浅底">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="4.6"/>
+          <path class="well" d="M11 42H53" stroke="#C7B99B" stroke-width="2.4"/>
+          <path class="gold" d="M15.5 42A16.5 10.5 0 0 0 48.5 42" stroke="#C9963B" stroke-width="3.8"/>
+          <path class="water" d="M22 55Q32 60 42 55" stroke="#2E6B9E" stroke-width="3"/>
+        </g>
+      </svg></div></div>
+      <div class="mono"><div class="row"><svg width="32" height="32" viewBox="0 0 64 64" role="img" aria-label="泉眼环 32px 单色">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="4.6"/>
+          <path class="well" d="M11 42H53" stroke="#5A7390" stroke-width="2.4"/>
+          <path class="gold" d="M15.5 42A16.5 10.5 0 0 0 48.5 42" stroke="#F6F1E4" stroke-width="3.8"/>
+          <path class="water" d="M22 55Q32 60 42 55" stroke="#F6F1E4" stroke-width="3"/>
+        </g>
+      </svg></div></div>
+      <div class="tag">加粗描边 · 间距 ≥ 2px</div>
+    </section>
+
+    <section class="card">
+      <div class="size">64 PX</div>
+      <div class="dark"><div class="row"><svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="泉眼环 64px">
+        <rect width="64" height="64" rx="12" fill="#0B1726"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="3.6"/>
+          <path class="well" d="M10 42H54" stroke="#2E4E70" stroke-width="2"/>
+          <path class="gold" d="M15 42A17 11 0 0 0 49 42" stroke="#E2B95E" stroke-width="3"/>
+          <path class="water" d="M21 56Q32 61 43 56" stroke="#6FA8D4" stroke-width="2.4"/>
+        </g>
+      </svg></div></div>
+      <div class="light"><div class="row"><svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="泉眼环 64px 浅底">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="3.6"/>
+          <path class="well" d="M10 42H54" stroke="#C7B99B" stroke-width="2"/>
+          <path class="gold" d="M15 42A17 11 0 0 0 49 42" stroke="#C9963B" stroke-width="3"/>
+          <path class="water" d="M21 56Q32 61 43 56" stroke="#2E6B9E" stroke-width="2.4"/>
+        </g>
+      </svg></div></div>
+      <div class="mono"><div class="row"><svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="泉眼环 64px 单色">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path class="bone" d="M24.4 42.5A14 18.5 0 1 1 39.6 42.5" stroke="#F6F1E4" stroke-width="3.6"/>
+          <path class="well" d="M10 42H54" stroke="#5A7390" stroke-width="2"/>
+          <path class="gold" d="M15 42A17 11 0 0 0 49 42" stroke="#F6F1E4" stroke-width="3"/>
+          <path class="water" d="M21 56Q32 61 43 56" stroke="#F6F1E4" stroke-width="2.4"/>
+        </g>
+      </svg></div></div>
+      <div class="tag">标准版 · 深蓝 / 骨白 / 金 / 单色</div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

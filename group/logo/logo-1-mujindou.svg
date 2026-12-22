@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="beanClip">
+      <path d="M258 34C328 34 392 98 410 182C430 274 410 386 344 444C310 474 282 488 254 488C222 488 190 470 156 434C96 370 82 258 104 174C124 92 188 34 258 34Z"/>
+    </clipPath>
+  </defs>
+  <path d="M258 34C328 34 392 98 410 182C430 274 410 386 344 444C310 474 282 488 254 488C222 488 190 470 156 434C96 370 82 258 104 174C124 92 188 34 258 34Z" fill="#123A63" stroke="#C9963F" stroke-width="14" stroke-linejoin="round"/>
+  <g clip-path="url(#beanClip)">
+    <path d="M88 322C168 282 344 282 424 322L424 512H88Z" fill="#06172E"/>
+    <path d="M126 316C180 286 332 286 386 316" fill="none" stroke="#4B7CB5" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M206 283A78 78 0 1 1 306 283C306 314 292 338 268 350C244 362 222 354 214 334" fill="none" stroke="#F0C064" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
